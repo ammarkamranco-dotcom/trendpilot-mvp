@@ -1,0 +1,82 @@
+[
+    {
+        "trend_id": "TR-UK-MC-FW25-01",
+        "title": "The New Gorpcore",
+        "rationale": "Gorpcore evolves from pure technical wear to a more urban, layered aesthetic. Driven by a blend of outdoor utility and high-street fashion, this trend focuses on durable, water-resistant fabrics, functional pockets, and a muted, earthy color palette. It appeals to the consumer seeking performance without sacrificing style in city environments.",
+        "why_now": "The permanent shift to casual, comfortable, and functional clothing, with a focus on durability and sustainability.",
+        "color_palette": [
+            {"hex": "#4F4F4F", "name": "Dark Slate (Asphalt)"},
+            {"hex": "#8B4513", "name": "Saddle Brown (Bark)"},
+            {"hex": "#A9A9A9", "name": "Dark Gray (Concrete)"},
+            {"hex": "#008080", "name": "Teal (Lichen)"},
+            {"hex": "#F5F5DC", "name": "Beige (Sand)"}
+        ],
+        "silhouettes": ["Oversized Puffer Vest", "Tapered Cargo Trouser"],
+        "fabric_notes": "Recycled nylon, heavy-duty canvas, fleece lining. Water-repellent finishes and tonal hardware.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-MC-FW25-02",
+        "title": "Quiet Luxury Tailoring",
+        "rationale": "A continuation of the 'Quiet Luxury' movement, applying its principles to everyday casualwear. This trend emphasizes high-quality materials, impeccable fit, and a complete absence of visible branding. The color palette is rich and monochromatic, focusing on deep neutrals for a timeless, investment-piece feel.",
+        "why_now": "Economic uncertainty and a desire for timeless, high-value items that transcend fast fashion cycles.",
+        "color_palette": [
+            {"hex": "#212121", "name": "Text Black (Obsidian)"},
+            {"hex": "#5D4037", "name": "Deep Brown (Mahogany)"},
+            {"hex": "#757575", "name": "Medium Gray (Slate)"},
+            {"hex": "#B0BEC5", "name": "Light Gray (Mist)"},
+            {"hex": "#455A64", "name": "Dark Blue (Ink)"}
+        ],
+        "silhouettes": ["Relaxed-fit Blazer (unstructured)", "Wide-leg Wool Trouser"],
+        "fabric_notes": "Merino wool, cashmere blends, brushed cotton. Soft-touch finishes and subtle texture variations.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-MC-FW25-03",
+        "title": "Retro Sports Club",
+        "rationale": "A nostalgic nod to 90s and early 2000s sportswear, specifically focusing on classic tennis and rugby club aesthetics. This trend is driven by youth culture's embrace of retro styles and the preppy look. Key items are executed in bold primary colors and feature collegiate-style logos and striping.",
+        "why_now": "The cyclical nature of fashion, with a strong current appetite for recognizable, comfort-driven retro sportswear.",
+        "color_palette": [
+            {"hex": "#D32F2F", "name": "Deep Red (Maroon)"},
+            {"hex": "#1976D2", "name": "Royal Blue (Cobalt)"},
+            {"hex": "#FFC107", "name": "Gold (Trophy)"},
+            {"hex": "#FFFFFF", "name": "White (Chalk)"},
+            {"hex": "#000000", "name": "Black (Pitch)"}
+        ],
+        "silhouettes": ["Oversized Rugby Shirt", "Straight-leg Sweatpant"],
+        "fabric_notes": "Heavy pique cotton, loopback jersey, soft fleece. Embroidered crests and contrast collars.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-MC-FW25-04",
+        "title": "Dark Utility",
+        "rationale": "A darker, more aggressive take on utility and workwear, drawing inspiration from military and industrial aesthetics. This trend is characterized by structured silhouettes, dark, washed-out colors, and a focus on durable, practical details like reinforced stitching and multiple pockets. It offers a rugged, masculine alternative to softer casual trends.",
+        "why_now": "A consumer desire for clothing that projects strength and resilience in an uncertain world.",
+        "color_palette": [
+            {"hex": "#1C1C1C", "name": "Charcoal (Soot)"},
+            {"hex": "#4B5320", "name": "Drab Green (Olive)"},
+            {"hex": "#808080", "name": "Gray (Steel)"},
+            {"hex": "#696969", "name": "Dim Gray (Gunmetal)"},
+            {"hex": "#A9A9A9", "name": "Dark Gray (Concrete)"}
+        ],
+        "silhouettes": ["Boxy Work Jacket", "Double-knee Denim"],
+        "fabric_notes": "Heavy cotton twill, raw denim, thick corduroy. Enzyme washing for a worn-in look, matte black hardware.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-MC-FW25-05",
+        "title": "Minimalist Knitwear",
+        "rationale": "Elevated, comfortable knitwear becomes the centerpiece of the casual wardrobe. This trend focuses on simple, well-cut knit garments in luxurious textures and a clean, neutral palette. It is a direct response to the work-from-home culture, where comfort and presentability must coexist.",
+        "why_now": "The enduring need for elevated comfort and versatile pieces that can be dressed up or down.",
+        "color_palette": [
+            {"hex": "#E0E0E0", "name": "Off-White (Chalk)"},
+            {"hex": "#B0BEC5", "name": "Light Gray (Mist)"},
+            {"hex": "#795548", "name": "Brown (Cocoa)"},
+            {"hex": "#5D4037", "name": "Deep Brown (Mahogany)"},
+            {"hex": "#212121", "name": "Text Black (Obsidian)"}
+        ],
+        "silhouettes": ["Chunky Knit Cardigan", "Fine-gauge Turtleneck"],
+        "fabric_notes": "Alpaca blends, chunky merino wool, soft cotton knits. Ribbed textures and minimal seams.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "trend_id": "TR-PK-MC-FW25-01",
+        "title": "The Modern Minimalist",
+        "rationale": "A sophisticated, clean aesthetic that appeals to the urban Pakistani professional. Focuses on quality basics, neutral tones, and precise tailoring. This trend is driven by aspirational consumers seeking a 'quiet luxury' look that is both modest and modern, aligning with global trends seen in brands like Uniqlo and COS.",
+        "why_now": "A shift towards investment pieces and away from fast-changing trends, driven by social media and globalized style awareness.",
+        "color_palette": [
+            {"hex": "#212121", "name": "Charcoal Black (Basalt)"},
+            {"hex": "#B0BEC5", "name": "Light Gray (Mist)"},
+            {"hex": "#E0E0E0", "name": "Off-White (Chalk)"},
+            {"hex": "#795548", "name": "Brown (Cocoa)"},
+            {"hex": "#455A64", "name": "Dark Blue (Ink)"}
+        ],
+        "silhouettes": ["Relaxed-fit Mandarin Collar Shirt", "Straight-leg Chino"],
+        "fabric_notes": "Heavy-weight cotton twill, fine-gauge merino wool blends, brushed flannel. Matte finishes and minimal branding.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-PK-MC-FW25-02",
+        "title": "Heritage Utility",
+        "rationale": "Blending traditional Pakistani fabrics and motifs with functional, Western-style utility wear. This trend is a response to the desire for clothing that is culturally relevant yet practical for modern life. It incorporates durable fabrics and multi-pocket designs, suitable for the mild Pakistani winter and urban commuting.",
+        "why_now": "A strong local movement to celebrate and integrate national heritage into contemporary fashion, especially among younger generations.",
+        "color_palette": [
+            {"hex": "#5D4037", "name": "Deep Brown (Mahogany)"},
+            {"hex": "#388E3C", "name": "Forest Green (Jungle)"},
+            {"hex": "#FFEB3B", "name": "Mustard Yellow (Spice)"},
+            {"hex": "#FBE0C4", "name": "Cream (Khaadi)"},
+            {"hex": "#000080", "name": "Navy Blue (Indigo)"}
+        ],
+        "silhouettes": ["Utility Shalwar Kameez (Modern Cut)", "Overshirt Jacket"],
+        "fabric_notes": "Thick cotton, denim, and Khaddar. Subtle block prints, embroidery details, and durable hardware.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-PK-MC-FW25-03",
+        "title": "Varsity Revival",
+        "rationale": "The global resurgence of preppy and varsity aesthetics, adapted for the Pakistani youth market. This trend is driven by US and UK media influence and a desire for a clean, youthful, and aspirational look. Key pieces include letterman jackets, polo shirts, and rugby shirts, often layered for the cooler months.",
+        "why_now": "Nostalgia for early 2000s American pop culture is strong, and the aesthetic offers a safe, stylish, and easily recognizable look.",
+        "color_palette": [
+            {"hex": "#D32F2F", "name": "Deep Red (Maroon)"},
+            {"hex": "#1976D2", "name": "Royal Blue (Cobalt)"},
+            {"hex": "#FFC107", "name": "Gold (Trophy)"},
+            {"hex": "#FFFFFF", "name": "White (Jersey)"},
+            {"hex": "#000000", "name": "Black (Pitch)"}
+        ],
+        "silhouettes": ["Oversized Letterman Jacket", "Slim-fit Polo Shirt"],
+        "fabric_notes": "Fleece, heavy jersey, corduroy. Embroidered patches, ribbed cuffs, and contrast piping.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-PK-MC-FW25-04",
+        "title": "Dark Academia Lite",
+        "rationale": "A toned-down version of the 'Dark Academia' trend, focusing on intellectual, layered looks suitable for university students and young professionals. The color palette is rich and earthy, emphasizing textures like tweed and corduroy. It provides a sophisticated and mature alternative to purely casual wear.",
+        "why_now": "The aesthetic provides a strong visual identity for consumers seeking to project intelligence and seriousness in their style.",
+        "color_palette": [
+            {"hex": "#4E342E", "name": "Dark Coffee (Espresso)"},
+            {"hex": "#6D4C41", "name": "Cinnamon (Spice)"},
+            {"hex": "#BCAAA4", "name": "Taupe (Parchment)"},
+            {"hex": "#3E2723", "name": "Dark Brown (Walnut)"},
+            {"hex": "#8D6E63", "name": "Light Brown (Suede)"}
+        ],
+        "silhouettes": ["Turtleneck Sweater", "Tailored Wool Blend Trousers"],
+        "fabric_notes": "Tweed, corduroy, fine-gauge knitwear, brushed cotton. Layering is key, with minimal patterns.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-PK-MC-FW25-05",
+        "title": "Streetwear Comfort",
+        "rationale": "The enduring appeal of comfortable, oversized streetwear, adapted for the cooler season. This trend prioritizes soft fabrics, relaxed fits, and bold graphic elements. It is the most accessible and widely adopted trend among the youth, driven by global music and sports culture.",
+        "why_now": "Comfort remains paramount, and oversized silhouettes offer a modern, modest, and easy-to-wear option for the mass market.",
+        "color_palette": [
+            {"hex": "#000000", "name": "Black (Pitch)"},
+            {"hex": "#FF0000", "name": "Red (Signal)"},
+            {"hex": "#00FF00", "name": "Lime Green (Glow)"},
+            {"hex": "#C0C0C0", "name": "Silver (Metal)"},
+            {"hex": "#FFFFFF", "name": "White (Frost)"}
+        ],
+        "silhouettes": ["Heavyweight Hoodie", "Loose-fit Jogger"],
+        "fabric_notes": "Brushed-back fleece, heavy jersey, technical polyester. Large-scale screen prints, puff prints, and subtle reflective details.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    }
+]

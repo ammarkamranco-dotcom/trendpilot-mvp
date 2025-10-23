@@ -1,0 +1,40 @@
+graph TD
+    subgraph "TrendPilot AI Web App Wireframe"
+        A[User Inputs] --> B(Generate Report Button)
+        B --> C[Report Output Area]
+    end
+
+    subgraph "User Inputs (Sidebar)"
+        direction TB
+        A1(Region: UK, Pakistan)
+        A2(Category: Women's/Men's Casualwear)
+        A3(Season: SS26, FW25)
+        A1 --> A2
+        A2 --> A3
+        A3 --> B
+    end
+
+    subgraph "Report Output Area (Main Content)"
+        direction TB
+        C1[Trend 1: Title + Rationale]
+        C2[Trend 2: Title + Rationale]
+        C3[Trend 3: Title + Rationale]
+        C4[Trend 4: Title + Rationale]
+        C5[Trend 5: Title + Rationale]
+        C6(Download PDF Report Button)
+        C1 --> C2
+        C2 --> C3
+        C3 --> C4
+        C4 --> C5
+        C5 --> C6
+    end
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#bbf,stroke:#333,stroke-width:2px
+    style C fill:#ccf,stroke:#333,stroke-width:2px
+    style C1 fill:#fff,stroke:#ccc
+    style C2 fill:#fff,stroke:#ccc
+    style C3 fill:#fff,stroke:#ccc
+    style C4 fill:#fff,stroke:#ccc
+    style C5 fill:#fff,stroke:#ccc
+    style C6 fill:#afa,stroke:#333,stroke-width:2px

@@ -1,0 +1,82 @@
+[
+    {
+        "trend_id": "TR-UK-WC-SS26-01",
+        "title": "Coastal Granddaughter",
+        "rationale": "A sophisticated evolution of the 'Coastal Grandmother' aesthetic, this trend targets younger D2C consumers with a focus on natural fibers, relaxed tailoring, and a sun-bleached color palette. It speaks to a desire for escapism and quiet luxury, driven by social media influencers promoting a relaxed, aspirational lifestyle.",
+        "why_now": "The post-pandemic desire for comfort meets the 'old money' aesthetic, creating a high-low blend perfect for D2C brands.",
+        "color_palette": [
+            {"hex": "#F5F5DC", "name": "Beige (Canvas)"},
+            {"hex": "#E0FFFF", "name": "Light Cyan (Seafoam)"},
+            {"hex": "#B0C4DE", "name": "Powder Blue (Sky)"},
+            {"hex": "#8B4513", "name": "Saddle Brown (Driftwood)"},
+            {"hex": "#F0FFF0", "name": "Honeydew (Salt)"}
+        ],
+        "silhouettes": ["Oversized Linen Shirt", "Wide-leg Drawstring Trouser"],
+        "fabric_notes": "Linen blends, cotton gauze, lightweight terrycloth. Sun-bleached washes and subtle texture variations.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-WC-SS26-02",
+        "title": "Neo-Sport Utility",
+        "rationale": "An elevated take on gorpcore and utility wear, moving away from heavy technical fabrics to lighter, more fashion-forward materials. Key drivers are the rise of outdoor activities and the need for versatile, multi-functional clothing that transitions seamlessly from city to trail. Focus on smart pocket placement and adjustable elements.",
+        "why_now": "Consumers demand clothing that works harder and smarter, blending technical performance with high street style.",
+        "color_palette": [
+            {"hex": "#2F4F4F", "name": "Dark Slate Gray (Tarmac)"},
+            {"hex": "#90EE90", "name": "Light Green (Moss)"},
+            {"hex": "#FFD700", "name": "Gold (High-Vis)"},
+            {"hex": "#A9A9A9", "name": "Dark Gray (Concrete)"},
+            {"hex": "#FFFFFF", "name": "White (Chalk)"}
+        ],
+        "silhouettes": ["Cropped Cargo Vest", "Parachute Skirt"],
+        "fabric_notes": "Lightweight ripstop nylon, recycled polyester, mesh inserts. Water-repellent finishes and matte hardware.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-WC-SS26-03",
+        "title": "Digital Lavender Haze",
+        "rationale": "A strong color-driven trend centered on soft, ethereal purples and blues. This trend is fueled by the metaverse aesthetic and a consumer desire for calming, optimistic colors. It translates into soft, fluid fabrics and simple, comfortable shapes, making it an easy entry point for D2C brands.",
+        "why_now": "Digital aesthetics are moving into the physical world, making soft, synthetic colors a key driver for Gen Z purchases.",
+        "color_palette": [
+            {"hex": "#E6E6FA", "name": "Lavender (Digital)"},
+            {"hex": "#ADD8E6", "name": "Light Blue (Sky)"},
+            {"hex": "#F08080", "name": "Light Coral (Blush)"},
+            {"hex": "#483D8B", "name": "Dark Slate Blue (Deep)"},
+            {"hex": "#F5FFFA", "name": "Mint Cream (Air)"}
+        ],
+        "silhouettes": ["Fluid Slip Dress", "Relaxed Knit Cardigan"],
+        "fabric_notes": "Viscose, satin, fine gauge knits. Soft-touch finishes and subtle sheen.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-WC-SS26-04",
+        "title": "Artisan Revival",
+        "rationale": "A reaction against fast fashion, focusing on handcrafted looks, natural dyes, and bohemian textures. This trend is driven by conscious consumers seeking unique, sustainable, and ethically-sourced pieces. It allows for high-impact visual merchandising and storytelling for D2C brands.",
+        "why_now": "Sustainability and individuality are core consumer values, driving demand for unique, imperfect, and artisanal products.",
+        "color_palette": [
+            {"hex": "#CD853F", "name": "Peru (Terracotta)"},
+            {"hex": "#556B2F", "name": "Dark Olive Green (Moss)"},
+            {"hex": "#F5DEB3", "name": "Wheat (Natural)"},
+            {"hex": "#8B0000", "name": "Dark Red (Rust)"},
+            {"hex": "#000000", "name": "Black (Charcoal)"}
+        ],
+        "silhouettes": ["Smocked Bodice Top", "Tiered Maxi Skirt"],
+        "fabric_notes": "Raw silk, organic cotton, hemp. Embroidery, crochet, and natural tie-dye techniques.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    },
+    {
+        "trend_id": "TR-UK-WC-SS26-05",
+        "title": "Y2K Re-Imagined",
+        "rationale": "The continued influence of Y2K fashion, but with a more refined, less overtly 'costume' feel. Key items include low-rise waistlines, mini skirts, and cropped tops, but executed in higher-quality fabrics and more mature color palettes. This trend is essential for capturing the Gen Z market.",
+        "why_now": "Nostalgia cycles continue to drive youth fashion, but the aesthetic is maturing into a more wearable form.",
+        "color_palette": [
+            {"hex": "#FFC0CB", "name": "Pink (Bubblegum)"},
+            {"hex": "#00FFFF", "name": "Aqua (Cyber)"},
+            {"hex": "#800080", "name": "Purple (Grape)"},
+            {"hex": "#FFFF00", "name": "Yellow (Neon)"},
+            {"hex": "#C0C0C0", "name": "Silver (Chrome)"}
+        ],
+        "silhouettes": ["Baby Tee", "Low-Rise Denim Mini Skirt"],
+        "fabric_notes": "Stretch jersey, light denim, metallic finishes, sheer mesh. Rhinestone embellishments and contrast stitching.",
+        "moodboard_images": ["static/moodboard_placeholder_1.jpg", "static/moodboard_placeholder_2.jpg", "static/moodboard_placeholder_3.jpg"]
+    }
+]

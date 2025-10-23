@@ -1,0 +1,144 @@
+TRENDPILOT AI - 10-SLIDE MINI DECK OUTLINE
+
+---
+
+SLIDE 1: TITLE SLIDE
+Title: TrendPilot AI
+Subtitle: Fashion Trend Forecasting for D2C Brands
+Tagline: WGSN-style clarity at 1/10th the price
+Design: Hero image of the app interface + brand colors
+
+---
+
+SLIDE 2: THE PROBLEM
+Headline: The Trend Forecasting Problem
+Content:
+- 78% of D2C brands struggle with trend forecasting
+- Traditional agencies cost £5k+/month
+- Manual analysis takes weeks
+- Generic global trends don't apply to UK/South Asia
+
+Visual: 3-4 pain points with icons
+
+---
+
+SLIDE 3: THE MARKET OPPORTUNITY
+Headline: A £1B+ Market Waiting for Disruption
+Content:
+- 50,000+ D2C fashion brands globally
+- 15,000+ in UK & South Asia
+- Average spend on trend forecasting: £3k–£10k/year
+- Demand for affordable, fast alternatives: Growing 40% YoY
+
+Visual: Market size chart or infographic
+
+---
+
+SLIDE 4: THE SOLUTION
+Headline: Introducing TrendPilot AI
+Content:
+- AI-powered trend forecasting in 3 minutes
+- Hyper-focused on UK & South Asia markets
+- 5 actionable trends per report
+- Color palettes, silhouettes, fabric notes, moodboards
+- Professional PDF exports
+
+Visual: Screenshot of the app interface
+
+---
+
+SLIDE 5: HOW IT WORKS
+Headline: 3 Simple Steps
+Content:
+1. Select region, category, season
+2. AI analyzes social signals, search trends, retail data
+3. Get professional PDF report
+
+Visual: 3-step process diagram + sample report page
+
+---
+
+SLIDE 6: DATA & SIGNALS
+Headline: Powered by Real Data
+Content:
+- Social media signals (TikTok, Instagram, Pinterest)
+- Search trends (Google, YouTube)
+- Retail data (major fashion retailers)
+- All aggregated and anonymized
+
+Visual: Data sources icons + sample trend insights
+
+---
+
+SLIDE 7: SAMPLE REPORTS
+Headline: What You Get
+Content:
+- Cover page with branding
+- Executive summary
+- 5 trend pages (one per trend)
+- Each trend includes:
+  * Title & rationale
+  * Color palette (HEX + names)
+  * Silhouettes
+  * Fabric/finish notes
+  * Moodboard images
+
+Visual: Screenshots of sample PDF pages
+
+---
+
+SLIDE 8: PRICING & TIERS
+Headline: Simple, Transparent Pricing
+Content:
+Starter: £29/month
+- 5 reports/month
+- 2 regions, 2 categories
+
+Pro: £99/month (Most Popular)
+- Unlimited reports
+- All regions & categories
+- Priority support
+- Custom palettes
+
+Agency: £249/month
+- Everything in Pro
+- White-label option
+- API access
+- Dedicated support
+
+Visual: 3-column pricing table with checkmarks
+
+---
+
+SLIDE 9: TRACTION & NEXT STEPS
+Headline: Where We Are & Where We're Going
+Content:
+- MVP launched (3 sample reports generated)
+- Early access cohort: 50 D2C brands
+- First month free for early adopters
+- Series A roadmap: Additional regions, categories, features
+
+Visual: Timeline or milestone chart
+
+---
+
+SLIDE 10: CALL TO ACTION
+Headline: Join the Trend Forecasting Revolution
+Content:
+- Early access now open
+- First month free
+- No credit card required
+- Link to sign up
+
+Visual: Large CTA button + brand logo + contact info
+
+---
+
+DESIGN NOTES:
+- Use brand colors: Primary Blue (#1A237E), Accent Coral (#FF6F61)
+- Font: Poppins (headings), Roboto (body)
+- Clean, minimal design with plenty of white space
+- Include app screenshots and sample report pages
+- Use icons and infographics to break up text
+- Consistent branding across all slides
+
